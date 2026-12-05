@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.0.44](https://github.com/brickhouse-tech/npm-shdoc/compare/v0.0.43...v0.0.44) (2026-12-05)
+
 ## [0.0.43](https://github.com/brickhouse-tech/npm-shdoc/compare/v0.0.42...v0.0.43) (2026-12-05)
 
 ## [0.0.42](https://github.com/brickhouse-tech/npm-shdoc/compare/v0.0.41...v0.0.42) (2026-12-03)
