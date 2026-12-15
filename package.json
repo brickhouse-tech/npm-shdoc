@@ -1,6 +1,6 @@
 {
   "name": "npm-shdoc",
-  "version": "0.0.44",
+  "version": "0.0.45",
   "description": "",
   "bin": {
     "shdoc": "dist/shdoc",
